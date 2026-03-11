@@ -6,6 +6,7 @@ namespace Lab3.Controllers
     [ApiController]
     public class MainController : ControllerBase
     {
+        [HttpGet]
         public IActionResult Get()
         {
             return Ok("Hello World!");

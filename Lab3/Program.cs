@@ -2,7 +2,9 @@ namespace Lab3
 {
     public class Program
     {
-        private static int A = 0;
+        protected Program()
+        {
+        }
 
         public static void Main(string[] args)
         {
@@ -15,7 +17,7 @@ namespace Lab3
 
             if (app.Environment.IsDevelopment())
             {
-                
+                app.UseDeveloperExceptionPage();
             }
 
             app.MapControllers();
